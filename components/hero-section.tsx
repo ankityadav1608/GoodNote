@@ -45,7 +45,7 @@ export default function HeroSection() {
                   as="h1"
                   className="mt-8 max-w-2xl text-balance text-5xl font-medium md:text-6xl lg:mt-16"
                 >
-                  🔥 Forge Smarter Notes. Code Better.
+                  🔥 Create Smarter Notes. Code Better.
                 </TextEffect>
                 <TextEffect
                   per="line"
@@ -55,7 +55,7 @@ export default function HeroSection() {
                   as="p"
                   className="mt-8 max-w-2xl text-pretty text-lg"
                 >
-                  Supercharge your workflow with NoteForge — the smartest way to
+                  Supercharge your workflow with GoodNote — the smartest way to
                   capture, organize, and link dev notes, code snippets, and
                   technical insights.
                 </TextEffect>

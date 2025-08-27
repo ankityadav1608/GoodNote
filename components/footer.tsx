@@ -12,12 +12,12 @@ export default function Footer() {
         >
           <Image src="/noteforge-logo.png" alt="logo" width={60} height={60} />
 
-          <span className="text-2xl font-bold">Noteforge</span>
+          <span className="text-2xl font-bold">GoodNote</span>
         </Link>
 
         <span className="text-muted-foreground block text-center text-sm">
           {" "}
-          © {new Date().getFullYear()} NoteForge, All rights reserved
+          © {new Date().getFullYear()} GoodNote, All rights reserved
         </span>
       </div>
     </footer>

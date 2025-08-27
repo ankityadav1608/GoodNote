@@ -9,9 +9,9 @@ import { Analytics } from "@vercel/analytics/react";
 
 
 export const metadata: Metadata = {
-  title: "NoteForge - Your Dev Note-Taking App",
+  title: "GoodNote - Your Dev Note-Taking App",
   description:
-    "NoteForge is a digital notebook that allows you to take notes, create notebooks, and more.",
+    "GoodNote is a digital notebook that allows you to take notes, create notebooks, and more.",
 };
 
 export default function RootLayout({
